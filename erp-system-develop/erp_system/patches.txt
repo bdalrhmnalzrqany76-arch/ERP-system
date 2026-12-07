@@ -1,0 +1,597 @@
+[pre_model_sync]
+erp_system.patches.v12_0.update_is_cancelled_field
+erp_system.patches.v11_0.rename_production_order_to_work_order
+erp_system.patches.v13_0.add_bin_unique_constraint
+erp_system.patches.v11_0.refactor_naming_series
+erp_system.patches.v11_0.refactor_autoname_naming
+erp_system.patches.v14_0.change_is_subcontracted_fieldtype
+execute:frappe.reload_doc("accounts", "doctype", "POS Payment Method") #2020-05-28
+erp_system.patches.v4_2.update_requested_and_ordered_qty #2021-03-31
+erp_system.patches.v5_7.update_item_description_based_on_item_master
+erp_system.patches.v4_2.repost_reserved_qty #2021-03-31
+erp_system.patches.v8_1.removed_roles_from_gst_report_non_indian_account #16-08-2018
+erp_system.patches.v10_0.fichier_des_ecritures_comptables_for_france
+erp_system.patches.v10_0.rename_price_to_rate_in_pricing_rule
+erp_system.patches.v10_0.set_currency_in_pricing_rule
+erp_system.patches.v10_0.update_translatable_fields
+execute:frappe.delete_doc('DocType', 'Production Planning Tool', ignore_missing=True)
+erp_system.patches.v11_0.rename_duplicate_item_code_values
+erp_system.patches.v11_0.make_quality_inspection_template
+erp_system.patches.v11_0.merge_land_unit_with_location
+erp_system.patches.v11_0.add_index_on_nestedset_doctypes
+erp_system.patches.v11_0.remove_modules_setup_page
+erp_system.patches.v11_0.update_department_lft_rgt
+erp_system.patches.v11_0.uom_conversion_data #30-06-2018
+erp_system.patches.v11_0.update_account_type_in_party_type
+erp_system.patches.v11_0.rename_supplier_type_to_supplier_group
+erp_system.patches.v10_1.transfer_subscription_to_auto_repeat
+erp_system.patches.v11_0.update_brand_in_item_price
+erp_system.patches.v11_0.create_default_success_action
+erp_system.patches.v11_0.rebuild_tree_for_company
+erp_system.patches.v11_0.create_department_records_for_each_company
+erp_system.patches.v11_0.make_location_from_warehouse
+erp_system.patches.v11_0.make_asset_finance_book_against_old_entries
+erp_system.patches.v11_0.check_buying_selling_in_currency_exchange
+erp_system.patches.v11_0.move_item_defaults_to_child_table_for_multicompany #02-07-2018 #19-06-2019
+erp_system.patches.v11_0.rename_overproduction_percent_field
+erp_system.patches.v11_0.update_backflush_subcontract_rm_based_on_bom
+erp_system.patches.v11_0.rename_members_with_naming_series #04-06-2018
+erp_system.patches.v11_0.set_update_field_and_value_in_workflow_state
+erp_system.patches.v11_0.update_total_qty_field
+erp_system.patches.v11_0.update_sales_partner_type
+erp_system.patches.v11_0.rename_asset_adjustment_doctype
+erp_system.patches.v11_0.set_user_permissions_for_department
+erp_system.patches.v11_0.hr_ux_cleanups
+erp_system.patches.v11_0.set_department_for_doctypes
+erp_system.patches.v11_0.update_allow_transfer_for_manufacture
+erp_system.patches.v11_0.add_item_group_defaults
+erp_system.patches.v11_0.add_expense_claim_default_account
+erp_system.patches.v11_0.make_job_card
+erp_system.patches.v11_0.add_default_dispatch_notification_template
+erp_system.patches.v11_0.add_market_segments
+erp_system.patches.v11_0.add_sales_stages
+execute:frappe.delete_doc_if_exists("Page", "sales-analytics")
+execute:frappe.delete_doc_if_exists("Page", "purchase-analytics")
+execute:frappe.delete_doc_if_exists("Page", "stock-analytics")
+execute:frappe.delete_doc_if_exists("Page", "production-analytics")
+erp_system.patches.v10_0.item_barcode_childtable_migrate # 16-02-2019
+erp_system.patches.v11_0.update_delivery_trip_status
+erp_system.patches.v11_0.rename_bom_wo_fields
+erp_system.patches.v11_0.renamed_from_to_fields_in_project
+erp_system.patches.v11_1.setup_guardian_role
+execute:frappe.delete_doc('DocType', 'Notification Control')
+erp_system.patches.v11_0.remove_barcodes_field_from_copy_fields_to_variants
+erp_system.patches.v12_0.set_task_status
+erp_system.patches.v11_0.make_italian_localization_fields # 26-03-2019
+erp_system.patches.v12_0.add_item_name_in_work_orders
+erp_system.patches.v12_0.update_pricing_rule_fields
+erp_system.patches.v11_1.make_job_card_time_logs
+erp_system.patches.v12_0.rename_pricing_rule_child_doctypes
+erp_system.patches.v12_0.move_target_distribution_from_parent_to_child
+erp_system.patches.v12_0.stock_entry_enhancements
+erp_system.patches.v10_0.item_barcode_childtable_migrate # 16-02-2019 #25-06-2019
+erp_system.patches.v12_0.make_item_manufacturer
+erp_system.patches.v12_0.move_item_tax_to_item_tax_template
+erp_system.patches.v11_1.set_variant_based_on
+erp_system.patches.v11_1.woocommerce_set_creation_user
+execute:frappe.delete_doc("Report", "Inactive Items")
+erp_system.patches.v11_1.delete_scheduling_tool
+erp_system.patches.v12_0.rename_tolerance_fields
+execute:frappe.delete_doc_if_exists("Page", "support-analytics")
+erp_system.patches.v12_0.remove_patient_medical_record_page
+erp_system.patches.v11_1.move_customer_lead_to_dynamic_column
+erp_system.patches.v11_1.set_default_action_for_quality_inspection
+erp_system.patches.v11_1.delete_bom_browser
+erp_system.patches.v11_1.set_missing_title_for_quotation
+erp_system.patches.v11_1.update_bank_transaction_status
+erp_system.patches.v11_1.renamed_delayed_item_report
+erp_system.patches.v11_1.set_missing_opportunity_from
+erp_system.patches.v12_0.set_quotation_status
+erp_system.patches.v12_0.set_priority_for_support
+erp_system.patches.v12_0.delete_priority_property_setter
+erp_system.patches.v12_0.set_default_batch_size
+execute:frappe.delete_doc("DocType", "Project Task")
+erp_system.patches.v11_1.update_default_supplier_in_item_defaults
+erp_system.patches.v12_0.update_due_date_in_gle
+erp_system.patches.v12_0.add_default_buying_selling_terms_in_company
+erp_system.patches.v12_0.create_accounting_dimensions_in_missing_doctypes #2020-05-11
+erp_system.patches.v11_1.set_status_for_material_request_type_manufacture
+erp_system.patches.v12_0.move_plaid_settings_to_doctype
+execute:frappe.reload_doc('desk', 'doctype', 'dashboard_chart_link')
+execute:frappe.reload_doc('desk', 'doctype', 'dashboard')
+execute:frappe.reload_doc('desk', 'doctype', 'dashboard_chart_source')
+execute:frappe.reload_doc('desk', 'doctype', 'dashboard_chart')
+execute:frappe.reload_doc('desk', 'doctype', 'dashboard_chart_field')
+erp_system.patches.v12_0.remove_bank_remittance_custom_fields
+erp_system.patches.v12_0.move_credit_limit_to_customer_credit_limit
+erp_system.patches.v12_0.add_variant_of_in_item_attribute_table
+erp_system.patches.v12_0.rename_bank_account_field_in_journal_entry_account
+erp_system.patches.v12_0.set_produced_qty_field_in_sales_order_for_work_order
+erp_system.patches.v12_0.set_cwip_and_delete_asset_settings
+erp_system.patches.v12_0.set_expense_account_in_landed_cost_voucher_taxes
+erp_system.patches.v12_0.replace_accounting_with_accounts_in_home_settings
+erp_system.patches.v12_0.set_automatically_process_deferred_accounting_in_accounts_settings
+erp_system.patches.v12_0.set_payment_entry_status
+erp_system.patches.v12_0.update_owner_fields_in_acc_dimension_custom_fields
+erp_system.patches.v12_0.update_price_or_product_discount
+erp_system.patches.v12_0.set_production_capacity_in_workstation
+erp_system.patches.v12_0.set_employee_preferred_emails
+erp_system.patches.v12_0.set_against_blanket_order_in_sales_and_purchase_order
+erp_system.patches.v12_0.set_cost_center_in_child_table_of_expense_claim
+erp_system.patches.v12_0.set_lead_title_field
+erp_system.patches.v12_0.set_permission_einvoicing
+erp_system.patches.v12_0.create_irs_1099_field_united_states
+erp_system.patches.v12_0.move_bank_account_swift_number_to_bank
+erp_system.patches.v12_0.rename_bank_reconciliation
+erp_system.patches.v12_0.rename_bank_reconciliation_fields # 2020-01-22
+erp_system.patches.v12_0.set_purchase_receipt_delivery_note_detail
+erp_system.patches.v12_0.add_permission_in_lower_deduction
+erp_system.patches.v12_0.set_received_qty_in_material_request_as_per_stock_uom
+erp_system.patches.v12_0.rename_account_type_doctype
+erp_system.patches.v12_0.recalculate_requested_qty_in_bin
+erp_system.patches.v12_0.set_total_batch_quantity
+erp_system.patches.v12_0.rename_mws_settings_fields
+erp_system.patches.v12_0.set_updated_purpose_in_pick_list
+erp_system.patches.v12_0.repost_stock_ledger_entries_for_target_warehouse
+erp_system.patches.v12_0.update_end_date_and_status_in_email_campaign
+erp_system.patches.v12_0.fix_quotation_expired_status
+erp_system.patches.v12_0.rename_pos_closing_doctype
+erp_system.patches.v13_0.replace_pos_payment_mode_table #2020-12-29
+execute:frappe.delete_doc_if_exists("Page", "appointment-analytic")
+execute:frappe.rename_doc("Desk Page", "Getting Started", "Home", force=True)
+erp_system.patches.v12_0.unset_customer_supplier_based_on_type_of_item_price
+erp_system.patches.v12_0.set_valid_till_date_in_supplier_quotation
+erp_system.patches.v12_0.set_serial_no_status #2020-05-21
+erp_system.patches.v12_0.update_price_list_currency_in_bom
+execute:frappe.reload_doctype('Dashboard')
+execute:frappe.reload_doc('desk', 'doctype', 'number_card_link')
+execute:frappe.delete_doc_if_exists('Dashboard', 'Accounts')
+erp_system.patches.v13_0.update_actual_start_and_end_date_in_wo
+erp_system.patches.v12_0.update_bom_in_so_mr
+execute:frappe.delete_doc("Report", "Department Analytics")
+erp_system.patches.v12_0.update_uom_conversion_factor
+erp_system.patches.v13_0.replace_pos_page_with_point_of_sale_page
+erp_system.patches.v13_0.delete_old_purchase_reports
+erp_system.patches.v12_0.set_italian_import_supplier_invoice_permissions
+erp_system.patches.v13_0.update_subscription
+erp_system.patches.v12_0.unhide_cost_center_field
+erp_system.patches.v13_0.update_sla_enhancements
+erp_system.patches.v13_0.update_deferred_settings
+erp_system.patches.v12_0.set_multi_uom_in_rfq
+erp_system.patches.v13_0.delete_old_sales_reports
+execute:frappe.delete_doc_if_exists("DocType", "Bank Reconciliation")
+execute:frappe.reload_doc("regional", "doctype", "e_invoice_settings")
+erp_system.patches.v13_0.loyalty_points_entry_for_pos_invoice #22-07-2020
+erp_system.patches.v12_0.fix_percent_complete_for_projects
+erp_system.patches.v13_0.delete_report_requested_items_to_order
+erp_system.patches.v12_0.update_item_tax_template_company
+erp_system.patches.v13_0.move_branch_code_to_bank_account
+erp_system.patches.v13_0.add_standard_navbar_items #2021-03-24
+erp_system.patches.v13_0.stock_entry_enhancements
+erp_system.patches.v12_0.rename_lost_reason_detail
+erp_system.patches.v13_0.drop_razorpay_payload_column
+erp_system.patches.v13_0.rename_issue_doctype_fields
+erp_system.patches.v13_0.change_default_pos_print_format
+erp_system.patches.v13_0.set_youtube_video_id
+erp_system.patches.v13_0.set_app_name
+erp_system.patches.v13_0.print_uom_after_quantity_patch
+erp_system.patches.v13_0.set_payment_channel_in_payment_gateway_account
+execute:frappe.delete_doc("Report", "Quoted Item Comparison")
+erp_system.patches.v13_0.update_member_email_address
+erp_system.patches.v13_0.update_pos_closing_entry_in_merge_log
+erp_system.patches.v13_0.add_po_to_global_search
+erp_system.patches.v13_0.update_returned_qty_in_pr_dn
+erp_system.patches.v13_0.create_uae_pos_invoice_fields
+erp_system.patches.v13_0.update_project_template_tasks
+erp_system.patches.v13_0.convert_qi_parameter_to_link_field
+erp_system.patches.v13_0.add_naming_series_to_old_projects # 1-02-2021
+erp_system.patches.v13_0.update_payment_terms_outstanding
+erp_system.patches.v13_0.delete_old_bank_reconciliation_doctypes
+erp_system.patches.v13_0.update_vehicle_no_reqd_condition
+erp_system.patches.v13_0.rename_membership_settings_to_non_profit_settings
+erp_system.patches.v13_0.setup_uae_vat_fields
+execute:frappe.db.set_value('System Settings', None, 'app_name', 'ERP SYSTEM')
+erp_system.patches.v12_0.purchase_receipt_status
+erp_system.patches.v13_0.fix_non_unique_represents_company
+erp_system.patches.v12_0.add_document_type_field_for_italy_einvoicing
+erp_system.patches.v13_0.update_shipment_status
+erp_system.patches.v13_0.remove_attribute_field_from_item_variant_setting
+erp_system.patches.v13_0.set_pos_closing_as_failed
+erp_system.patches.v13_0.update_timesheet_changes
+erp_system.patches.v13_0.add_doctype_to_sla #14-06-2021
+erp_system.patches.v13_0.bill_for_rejected_quantity_in_purchase_invoice
+erp_system.patches.v13_0.rename_issue_status_hold_to_on_hold
+erp_system.patches.v13_0.update_response_by_variance
+erp_system.patches.v13_0.update_job_card_details
+erp_system.patches.v13_0.add_missing_fg_item_for_stock_entry
+erp_system.patches.v13_0.update_subscription_status_in_memberships
+erp_system.patches.v13_0.update_amt_in_work_order_required_items
+erp_system.patches.v13_0.delete_orphaned_tables
+erp_system.patches.v13_0.update_tds_check_field #3
+erp_system.patches.v13_0.add_custom_field_for_south_africa #2
+erp_system.patches.v13_0.update_recipient_email_digest
+erp_system.patches.v13_0.shopify_deprecation_warning
+erp_system.patches.v13_0.remove_bad_selling_defaults
+erp_system.patches.v13_0.trim_whitespace_from_serial_nos  # 16-01-2022
+erp_system.patches.v13_0.migrate_stripe_api
+erp_system.patches.v13_0.reset_clearance_date_for_intracompany_payment_entries
+execute:frappe.reload_doc("erp_system_integrations", "doctype", "TaxJar Settings")
+execute:frappe.reload_doc("erp_system_integrations", "doctype", "Product Tax Category")
+erp_system.patches.v13_0.set_operation_time_based_on_operating_cost
+erp_system.patches.v13_0.create_gst_payment_entry_fields #27-11-2021
+erp_system.patches.v13_0.fix_invoice_statuses
+erp_system.patches.v13_0.replace_supplier_item_group_with_party_specific_item
+erp_system.patches.v13_0.update_dates_in_tax_withholding_category
+erp_system.patches.v14_0.update_opportunity_currency_fields
+erp_system.patches.v13_0.create_accounting_dimensions_in_pos_doctypes
+erp_system.patches.v13_0.create_custom_field_for_finance_book
+erp_system.patches.v13_0.modify_invalid_gain_loss_gl_entries #2
+erp_system.patches.v13_0.fix_additional_cost_in_mfg_stock_entry
+erp_system.patches.v13_0.set_status_in_maintenance_schedule_table
+erp_system.patches.v13_0.enable_scheduler_job_for_item_reposting
+erp_system.patches.v13_0.requeue_failed_reposts
+erp_system.patches.v13_0.update_job_card_status
+erp_system.patches.v13_0.enable_uoms
+erp_system.patches.v12_0.update_production_plan_status
+erp_system.patches.v13_0.healthcare_deprecation_warning
+erp_system.patches.v13_0.item_naming_series_not_mandatory
+erp_system.patches.v13_0.update_category_in_ltds_certificate
+erp_system.patches.v13_0.update_maintenance_schedule_field_in_visit
+erp_system.patches.v14_0.migrate_crm_settings
+erp_system.patches.v13_0.wipe_serial_no_field_for_0_qty
+erp_system.patches.v13_0.agriculture_deprecation_warning
+erp_system.patches.v13_0.hospitality_deprecation_warning
+erp_system.patches.v13_0.update_asset_quantity_field
+erp_system.patches.v13_0.delete_bank_reconciliation_detail
+erp_system.patches.v13_0.enable_provisional_accounting
+erp_system.patches.v13_0.non_profit_deprecation_warning
+erp_system.patches.v13_0.show_india_localisation_deprecation_warning
+erp_system.patches.v13_0.show_hr_payroll_deprecation_warning
+erp_system.patches.v13_0.reset_corrupt_defaults
+erp_system.patches.v13_0.create_accounting_dimensions_for_asset_repair
+erp_system.patches.v15_0.delete_taxjar_doctypes
+erp_system.patches.v15_0.delete_ecommerce_doctypes
+erp_system.patches.v14_0.update_reference_due_date_in_journal_entry
+erp_system.patches.v15_0.saudi_depreciation_warning
+erp_system.patches.v15_0.delete_saudi_doctypes
+erp_system.patches.v14_0.show_loan_management_deprecation_warning
+erp_system.patches.v14_0.clear_reconciliation_values_from_singles
+execute:frappe.rename_doc("Report", "TDS Payable Monthly", "Tax Withholding Details", force=True)
+erp_system.patches.v14_0.update_proprietorship_to_individual
+erp_system.patches.v15_0.rename_subcontracting_fields
+erp_system.patches.v15_0.unset_incorrect_additional_discount_percentage
+erp_system.patches.v16_0.convert_commission_rate_to_percent
+erp_system.patches.v16_0.convert_hide_currency_symbol_to_check
+erp_system.patches.v16_0.deduplicate_bank_account_balances
+
+[post_model_sync]
+erp_system.patches.v15_0.rename_gross_purchase_amount_to_net_purchase_amount
+erp_system.patches.v15_0.create_asset_depreciation_schedules_from_assets
+execute:frappe.delete_doc_if_exists('Workspace', 'ERP SYSTEM Integrations Settings')
+erp_system.patches.v14_0.update_posting_datetime_and_dropped_indexes #22-02-2024
+erp_system.patches.v14_0.rename_ongoing_status_in_sla_documents
+erp_system.patches.v14_0.delete_shopify_doctypes
+erp_system.patches.v14_0.delete_healthcare_doctypes
+erp_system.patches.v14_0.delete_hub_doctypes
+erp_system.patches.v14_0.delete_hospitality_doctypes # 20-01-2022
+erp_system.patches.v14_0.delete_agriculture_doctypes # 15-06-2022
+erp_system.patches.v14_0.delete_education_doctypes
+erp_system.patches.v14_0.delete_datev_doctypes
+erp_system.patches.v14_0.rearrange_company_fields
+erp_system.patches.v13_0.update_sane_transfer_against
+erp_system.patches.v14_0.migrate_cost_center_allocations
+erp_system.patches.v13_0.update_reserved_qty_closed_wo
+erp_system.patches.v13_0.update_exchange_rate_settings
+erp_system.patches.v14_0.delete_amazon_mws_doctype
+erp_system.patches.v13_0.set_work_order_qty_in_so_from_mr
+erp_system.patches.v13_0.item_reposting_for_incorrect_sl_and_gl
+erp_system.patches.v14_0.update_batch_valuation_flag
+erp_system.patches.v14_0.delete_non_profit_doctypes
+erp_system.patches.v13_0.set_return_against_in_pos_invoice_references
+erp_system.patches.v13_0.remove_unknown_links_to_prod_plan_items # 24-03-2022
+erp_system.patches.v13_0.change_default_item_manufacturer_fieldtype
+erp_system.patches.v13_0.requeue_recoverable_reposts
+erp_system.patches.v14_0.discount_accounting_separation
+erp_system.patches.v13_0.create_accounting_dimensions_in_orders
+erp_system.patches.v13_0.set_per_billed_in_return_delivery_note
+execute:frappe.delete_doc("DocType", "Naming Series")
+erp_system.patches.v13_0.job_card_status_on_hold
+erp_system.patches.v14_0.copy_is_subcontracted_value_to_is_old_subcontracting_flow
+erp_system.patches.v14_0.crm_ux_cleanup
+erp_system.patches.v14_0.migrate_existing_lead_notes_as_per_the_new_format
+erp_system.patches.v14_0.remove_india_localisation # 14-07-2022
+erp_system.patches.v13_0.fix_number_and_frequency_for_monthly_depreciation
+erp_system.patches.v14_0.remove_hr_and_payroll_modules # 20-07-2022
+erp_system.patches.v14_0.fix_crm_no_of_employees
+erp_system.patches.v14_0.create_accounting_dimensions_in_subcontracting_doctypes
+erp_system.patches.v14_0.fix_subcontracting_receipt_gl_entries
+erp_system.patches.v13_0.drop_unused_sle_index_parts
+erp_system.patches.v14_0.create_accounting_dimensions_for_asset_capitalization
+erp_system.patches.v14_0.create_incoterms_and_migrate_shipment
+erp_system.patches.v14_0.create_accounting_dimensions_for_payment_request
+erp_system.patches.v14_0.update_entry_type_for_journal_entry
+erp_system.patches.v14_0.change_autoname_for_tax_withheld_vouchers
+erp_system.patches.v14_0.set_pick_list_status
+erp_system.patches.v13_0.update_docs_link
+erp_system.patches.v15_0.update_asset_value_for_manual_depr_entries
+erp_system.patches.v15_0.update_gpa_and_ndb_for_assdeprsch
+erp_system.patches.v14_0.create_accounting_dimensions_for_closing_balance
+erp_system.patches.v14_0.set_period_start_end_date_in_pcv
+erp_system.patches.v14_0.update_closing_balances #20-12-2024
+execute:frappe.db.set_single_value("Accounts Settings", "merge_similar_account_heads", 0)
+erp_system.patches.v14_0.update_reference_type_in_journal_entry_accounts
+erp_system.patches.v14_0.update_subscription_details # 23-07-2025
+execute:frappe.delete_doc("Report", "Tax Detail", force=True)
+erp_system.patches.v15_0.enable_all_leads
+erp_system.patches.v14_0.update_company_in_ldc
+erp_system.patches.v14_0.set_packed_qty_in_draft_delivery_notes
+execute:frappe.delete_doc('DocType', 'Cash Flow Mapping Template Details', ignore_missing=True)
+execute:frappe.delete_doc('DocType', 'Cash Flow Mapping', ignore_missing=True)
+execute:frappe.delete_doc('DocType', 'Cash Flow Mapper', ignore_missing=True)
+execute:frappe.delete_doc('DocType', 'Cash Flow Mapping Template', ignore_missing=True)
+execute:frappe.delete_doc('DocType', 'Cash Flow Mapping Accounts', ignore_missing=True)
+erp_system.patches.v14_0.cleanup_workspaces
+erp_system.patches.v15_0.remove_loan_management_module #2023-07-03
+erp_system.patches.v14_0.set_report_in_process_SOA
+erp_system.buying.doctype.supplier.patches.migrate_supplier_portal_users
+execute:frappe.defaults.clear_default("fiscal_year")
+erp_system.patches.v15_0.remove_exotel_integration
+erp_system.patches.v14_0.single_to_multi_dunning
+execute:frappe.db.set_single_value('Selling Settings', 'allow_negative_rates_for_items', 0)
+erp_system.patches.v15_0.correct_asset_value_if_je_with_workflow
+erp_system.patches.v15_0.delete_woocommerce_settings_doctype
+erp_system.patches.v14_0.migrate_deferred_accounts_to_item_defaults
+erp_system.patches.v14_0.update_invoicing_period_in_subscription
+execute:frappe.delete_doc("Page", "welcome-to-erp_system")
+erp_system.patches.v15_0.migrate_payment_request_status
+erp_system.patches.v15_0.delete_payment_gateway_doctypes
+erp_system.patches.v14_0.create_accounting_dimensions_in_sales_order_item
+erp_system.patches.v15_0.update_sre_from_voucher_details
+erp_system.patches.v14_0.rename_over_order_allowance_field
+erp_system.patches.v14_0.migrate_delivery_stop_lock_field
+erp_system.patches.v14_0.add_default_for_repost_settings
+erp_system.patches.v15_0.rename_daily_depreciation_to_depreciation_amount_based_on_num_days_in_month
+erp_system.patches.v15_0.rename_depreciation_amount_based_on_num_days_in_month_to_daily_prorata_based
+erp_system.patches.v15_0.set_reserved_stock_in_bin
+erp_system.patches.v14_0.create_accounting_dimensions_in_supplier_quotation
+erp_system.patches.v14_0.update_zero_asset_quantity_field
+execute:frappe.db.set_single_value("Buying Settings", "project_update_frequency", "Each Transaction")
+execute:frappe.db.set_default("date_format", frappe.db.get_single_value("System Settings", "date_format"))
+erp_system.patches.v14_0.update_total_asset_cost_field
+erp_system.patches.v15_0.create_advance_payment_status
+erp_system.patches.v15_0.allow_on_submit_dimensions_for_repostable_doctypes #2025-06-19
+erp_system.patches.v14_0.create_accounting_dimensions_in_reconciliation_tool
+erp_system.patches.v14_0.update_flag_for_return_invoices #2024-03-22
+erp_system.patches.v15_0.create_accounting_dimensions_in_payment_request
+erp_system.patches.v14_0.update_pos_return_ledger_entries #2024-08-16
+erp_system.patches.v15_0.create_advance_payment_ledger_records #2025-07-08
+# below migration patch should always run last
+erp_system.patches.v14_0.migrate_gl_to_payment_ledger
+erp_system.stock.doctype.delivery_note.patches.drop_unused_return_against_index # 2023-12-20
+erp_system.patches.v14_0.set_maintain_stock_for_bom_item
+erp_system.patches.v15_0.delete_orphaned_asset_movement_item_records
+erp_system.patches.v15_0.fix_debit_credit_in_transaction_currency
+erp_system.patches.v15_0.rename_purchase_receipt_amount_to_purchase_amount
+erp_system.patches.v14_0.enable_set_priority_for_pricing_rules #1
+erp_system.patches.v15_0.rename_number_of_depreciations_booked_to_opening_booked_depreciations
+erp_system.patches.v15_0.add_default_operations
+erp_system.patches.v15_0.enable_old_serial_batch_fields
+erp_system.patches.v15_0.update_warehouse_field_in_asset_repair_consumed_item_doctype
+erp_system.patches.v15_0.update_asset_repair_field_in_stock_entry
+erp_system.patches.v15_0.update_total_number_of_booked_depreciations
+erp_system.patches.v15_0.do_not_use_batchwise_valuation
+erp_system.patches.v15_0.update_invoice_remarks
+erp_system.patches.v14_0.update_reports_with_range
+erp_system.patches.v15_0.drop_index_posting_datetime_from_sle
+erp_system.patches.v15_0.add_disassembly_order_stock_entry_type #1
+erp_system.patches.v15_0.set_standard_stock_entry_type
+erp_system.patches.v15_0.set_difference_amount_in_asset_value_adjustment
+erp_system.patches.v15_0.link_purchase_item_to_asset_doc
+erp_system.patches.v15_0.migrate_to_utm_analytics
+erp_system.patches.v15_0.update_sub_voucher_type_in_gl_entries
+erp_system.patches.v15_0.update_task_assignee_email_field_in_asset_maintenance_log
+erp_system.patches.v14_0.update_currency_exchange_settings_for_frankfurter
+erp_system.patches.v15_0.set_is_exchange_gain_loss_in_payment_entry_deductions
+erp_system.patches.v14_0.update_stock_uom_in_work_order_item
+erp_system.patches.v15_0.enable_allow_existing_serial_no
+erp_system.patches.v15_0.update_cc_in_process_statement_of_accounts
+erp_system.patches.v15_0.refactor_closing_stock_balance #5
+erp_system.patches.v15_0.update_asset_status_to_work_in_progress
+erp_system.patches.v15_0.rename_manufacturing_settings_field
+erp_system.patches.v15_0.sync_auto_reconcile_config #2025-08-26
+execute:frappe.db.set_single_value("Accounts Settings", "exchange_gain_loss_posting_date", "Payment")
+erp_system.patches.v14_0.disable_add_row_in_gross_profit
+erp_system.patches.v14_0.update_posting_datetime
+erp_system.patches.v15_0.rename_field_from_rate_difference_to_amount_difference
+erp_system.patches.v15_0.recalculate_amount_difference_field #2025-03-18
+erp_system.patches.v15_0.rename_sla_fields #2025-03-12
+erp_system.stock.doctype.stock_ledger_entry.patches.ensure_sle_indexes
+erp_system.patches.v15_0.update_query_report
+erp_system.patches.v15_0.set_purchase_receipt_row_item_to_capitalization_stock_item
+erp_system.patches.v15_0.update_payment_schedule_fields_in_invoices
+erp_system.patches.v15_0.rename_group_by_to_categorize_by
+execute:frappe.db.set_single_value("Accounts Settings", "receivable_payable_fetch_method", "Buffered Cursor")
+erp_system.patches.v14_0.set_update_price_list_based_on
+erp_system.patches.v15_0.update_journal_entry_type
+erp_system.patches.v15_0.add_bank_transaction_as_journal_entry_reference
+erp_system.patches.v15_0.set_grand_total_to_default_mop
+execute:frappe.db.set_single_value("Accounts Settings", "use_legacy_budget_controller", False)
+erp_system.patches.v15_0.set_cancelled_status_to_cancelled_pos_invoice
+erp_system.patches.v15_0.rename_group_by_to_categorize_by_in_custom_reports
+erp_system.patches.v15_0.remove_agriculture_roles
+erp_system.patches.v14_0.update_full_name_in_contract
+erp_system.patches.v15_0.drop_sle_indexes #2025-09-18
+erp_system.patches.v15_0.update_pick_list_fields
+execute:frappe.db.set_single_value("Accounts Settings", "confirm_before_resetting_posting_date", 1)
+erp_system.patches.v15_0.rename_pos_closing_entry_fields #2025-06-13
+erp_system.patches.v15_0.update_pegged_currencies
+erp_system.patches.v15_0.set_status_cancelled_on_cancelled_pos_opening_entry_and_pos_closing_entry
+erp_system.patches.v15_0.set_company_on_pos_inv_merge_log
+erp_system.patches.v15_0.update_payment_ledger_entries_against_advance_doctypes
+erp_system.patches.v15_0.rename_price_list_to_buying_price_list
+erp_system.patches.v15_0.repost_gl_entries_with_no_account_subcontracting #2025-08-04
+erp_system.patches.v15_0.patch_missing_buying_price_list_in_material_request
+erp_system.patches.v15_0.remove_sales_partner_from_consolidated_sales_invoice
+erp_system.patches.v15_0.update_uae_zero_rated_fetch
+erp_system.patches.v15_0.add_company_payment_gateway_account
+erp_system.patches.v16_0.set_invoice_type_in_pos_settings
+erp_system.patches.v15_0.update_fieldname_in_accounting_dimension_filter
+erp_system.patches.v16_0.make_workstation_operating_components #1
+erp_system.patches.v16_0.set_reporting_currency
+erp_system.patches.v16_0.set_posting_datetime_for_sabb_and_drop_indexes
+erp_system.patches.v16_0.update_serial_no_reference_name
+erp_system.patches.v16_0.update_account_categories_for_existing_accounts
+erp_system.patches.v16_0.create_company_custom_fields
+erp_system.patches.v16_0.rename_subcontracted_quantity
+erp_system.patches.v16_0.add_new_stock_entry_types
+erp_system.patches.v15_0.set_asset_status_if_not_already_set
+erp_system.patches.v15_0.toggle_legacy_controller_for_period_closing
+erp_system.patches.v16_0.update_serial_batch_entries #11-01-2026 10:00:00
+erp_system.patches.v16_0.set_company_wise_warehouses
+erp_system.patches.v16_0.set_valuation_method_on_companies
+erp_system.patches.v15_0.migrate_old_item_wise_tax_detail_data_to_table
+erp_system.patches.v16_0.migrate_budget_records_to_new_structure
+erp_system.patches.v16_0.update_currency_exchange_settings_for_frankfurter #2025-12-11
+erp_system.patches.v16_0.migrate_account_freezing_settings_to_company
+erp_system.patches.v16_0.populate_budget_distribution_total
+erp_system.patches.v16_0.set_mr_picked_qty
+erp_system.patches.v16_0.update_tax_withholding_field_in_payment_entry
+erp_system.patches.v16_0.migrate_tax_withholding_data
+erp_system.patches.v16_0.update_corrected_cancelled_status
+erp_system.patches.v16_0.fix_barcode_typo
+erp_system.patches.v16_0.add_accounting_dimensions_to_journal_template_accounts
+erp_system.patches.v16_0.set_post_change_gl_entries_on_pos_settings
+erp_system.patches.v15_0.create_accounting_dimensions_in_advance_taxes_and_charges
+execute:frappe.delete_doc_if_exists("Workspace Sidebar", "Opening & Closing")
+erp_system.patches.v16_0.migrate_transaction_deletion_task_flags_to_status # 2
+erp_system.patches.v16_0.set_ordered_qty_in_quotation_item
+erp_system.patches.v16_0.update_company_custom_field_in_bin
+erp_system.patches.v15_0.replace_http_with_https_in_sales_partner
+erp_system.patches.v16_0.migrate_asset_type_checkboxes_to_select
+erp_system.patches.v15_0.delete_quotation_lost_record_detail
+erp_system.patches.v16_0.add_portal_redirects
+erp_system.patches.v16_0.update_order_qty_and_requested_qty_based_on_mr_and_po
+erp_system.patches.v16_0.complete_onboarding_steps_for_older_sites #2
+erp_system.patches.v16_0.enable_serial_batch_setting
+erp_system.patches.v16_0.fix_titles
+erp_system.patches.v16_0.co_by_product_patch
+erp_system.patches.v16_0.set_idx_of_migrated_secondary_items
+erp_system.patches.v16_0.update_requested_qty_packed_item #2026-11-26
+erp_system.patches.v16_0.remove_payables_receivables_workspace
+erp_system.patches.v16_0.depends_on_inv_dimensions
+erp_system.patches.v16_0.uom_category
+erp_system.patches.v16_0.merge_repost_settings_to_accounts_settings
+erp_system.patches.v16_0.set_root_type_in_account_categories
+erp_system.patches.v16_0.scr_inv_dimension
+erp_system.patches.v16_0.packed_item_inv_dimen
+erp_system.patches.v16_0.set_not_applicable_on_german_item_tax_templates
+erp_system.patches.v16_0.set_default_letter_head_for_doctype_and_report
+erp_system.patches.v16_0.clear_procedures_from_receivable_report
+erp_system.patches.v16_0.migrate_address_contact_custom_fields
+erp_system.patches.v16_0.rename_secondary_item_type_field
+erp_system.patches.v16_0.submit_existing_product_bundles #1
+erp_system.patches.v16_0.migrate_subscription_generate_invoice_at
+erp_system.patches.v16_0.rename_subscription_billing_period_fields
+erp_system.patches.v16_0.drop_redundant_serial_no_index_from_sabb
+erp_system.patches.v16_0.set_default_close_opportunity_after_days
+execute:frappe.db.set_single_value("Accounts Settings", "pcv_job_timeout", 3600)
+erp_system.patches.v16_0.backfill_pick_list_transferred_qty
+erp_system.patches.v16_0.create_shop_floor_roles
+erp_system.patches.v15_0.backfill_sla_link_filters_on_custom_field
+erp_system.patches.v15_0.backfill_sla_link_filters_on_docfield
+erp_system.patches.v16_0.crm_settings_handle_allowed_users_for_frappe_crm
+erp_system.patches.v16_0.create_accounting_dimensions_in_landed_cost_taxes_and_charges
+erp_system.patches.v16_0.access_control_for_project_users
+erp_system.patches.v16_0.enable_book_stock_expense_gl_entries
+execute:frappe.db.set_single_value("Stock Settings", "use_inline_serial_batch_editor", 0)
+erp_system.patches.v16_0.recalculate_bins_for_production_plan_items
+erp_system.patches.v16_0.rename_ar_ap_ageing_filter
+erp_system.patches.v16_0.fix_subcontracting_titles
+erp_system.patches.v16_0.move_warehouse_defaults_to_company
+erp_system.patches.v16_0.backfill_repost_accounting_ledger_status
+erp_system.patches.v16_0.merge_seeded_item_group_root
+erp_system.patches.v16_0.set_stock_uom_in_job_card
+erp_system.patches.v16_0.set_work_order_requested_and_picked_qty
+erp_system.patches.v16_0.rename_italy_customer_name_fields
+erp_system.patches.v16_0.recalculate_purchase_receipt_billing_status
+erp_system.patches.v16_0.recalculate_mixed_purchase_receipt_billing_status
+erp_system.patches.v16_0.add_currency_to_blanket_orders
+erp_system.patches.v16_0.remove_frappe_crm_custom_fields
+erp_system.patches.v16_0.add_batch_split_stock_entry_type
+erp_system.patches.v16_0.add_transaction_roles_to_sms_settings
+erp_system.patches.v16_0.set_secondary_item_valuation_type
+erp_system.patches.v16_0.append_fieldname_to_pos_search_fields
+erp_system.patches.v16_0.set_supplier_quotation_order_status
+erp_system.patches.v16_0.recalculate_holiday_list_totals
+erp_system.patches.v16_0.recalculate_returned_delivery_note_billing_status
+erp_system.patches.v16_0.rename_component_cost_valuation_type
+erp_system.patches.v16_0.enable_serial_no_wise_valuation
+erp_system.patches.v16_0.add_voucher_index_to_repost_item_valuation
+erp_system.patches.v16_0.set_blanket_order_status
+erp_system.patches.v16_0.set_blanket_order_item_stock_uom
+erp_system.patches.v16_0.recalculate_subcontracting_order_service_cost
+erp_system.patches.v16_0.move_sub_assembly_rate_setting_to_bom_item
+erp_system.patches.v16_0.convert_plain_text_line_breaks_to_html
+erp_system.patches.v16_0.disable_add_total_row_in_trends_reports
+erp_system.patches.v16_0.set_gle_processing_status_to_completed
+erp_system.patches.v16_0.mirror_select_perms_to_custom_docperm
+erp_system.patches.v16_0.mirror_release_perms_to_custom_docperm #2026-10-05
+erp_system.patches.v16_0.mirror_warehouse_stock_manager_perms
+erp_system.patches.v16_0.remove_all_role_from_payment_terms_template
+erp_system.patches.v16_0.restrict_customer_group_permissions
+execute:from erp_system.setup.install import grant_address_read_to_accounts_manager; grant_address_read_to_accounts_manager()
+erp_system.patches.v16_0.remove_invalid_fetch_from_italy_payment_schedule_swift_number
+erp_system.patches.v16_0.set_user_on_timesheets
+erp_system.patches.v16_0.replace_legacy_print_formats_with_classic
+erp_system.patches.v16_0.set_stock_value_in_stock_closing_balance
+erp_system.patches.v16_0.reset_fifo_queue_in_stock_closing_balance
+erp_system.patches.v16_0.remove_invalid_fields_from_copy_fields_to_variants
+erp_system.patches.v16_0.fix_ifrs_cash_flow_template_formulas
+erp_system.patches.v16_0.disable_add_to_transit_on_standard_stock_entry_types
+erp_system.patches.v16_0.unhide_item_barcode_fields
+execute:frappe.db.set_value("Report", "Negative Batch Report", "prepared_report", 1)
+erp_system.patches.v16_0.scope_voice_call_settings_to_desk_users
+erp_system.patches.v16_0.set_default_mins_between_operations
+erp_system.patches.v16_0.rebuild_production_plan_requested_qty
+erp_system.patches.v16_0.set_value_adjustment_amount_on_asset
+erp_system.patches.v16_0.set_subcontracted_qty_in_work_orders
+erp_system.patches.v16_0.credit_job_card_transfers_to_their_operation
+erp_system.patches.v16_0.set_lost_on_in_opportunity
+erp_system.patches.v16_0.restore_in_words_print_defaults
+erp_system.patches.v16_0.apply_selling_settings_section_toggles
+erp_system.patches.v16_0.set_output_qty_in_work_order_operations
+execute:frappe.db.set_value("Dunning", {"docstatus": 0}, "status", "Draft", update_modified=False)
+execute:frappe.db.set_value("Dunning", {"docstatus": 2}, "status", "Cancelled", update_modified=False)
+execute:frappe.get_attr("erp_system.accounts.doctype.cheque_print_template.cheque_print_template.update_existing_cheque_print_formats")()
+erp_system.patches.v16_0.move_bom_creator_items_to_part_tree
+erp_system.patches.v16_0.set_fg_qty_on_job_card_material_request_transfers
+erp_system.patches.v16_0.encrypt_currency_exchange_access_key
+erp_system.patches.v16_0.remove_all_role_from_import_supplier_invoice
+erp_system.patches.v16_0.encrypt_bank_plaid_access_token
+erp_system.patches.v16_0.set_outstanding_for_zero_portion_payment_terms
+erp_system.patches.v16_0.restore_auto_reconciliation_job
+execute:frappe.get_attr("erp_system.accounts.doctype.dunning.dunning.update_superseded_dunnings")()
+erp_system.patches.v16_0.update_operation_status_for_upstream_process_loss
+erp_system.patches.v16_0.share_assigned_appointments_with_agents
+erp_system.patches.v16_0.link_receipt_reservations_to_production_plan_rows
+erp_system.patches.v16_0.merge_grey_letter_head_into_company_letter_head
+erp_system.patches.v16_0.drop_item_code_warehouse_posting_datetime_index_from_sabb
+erp_system.patches.v16_0.drop_unfolded_item_search_index #2026-11-09
+erp_system.patches.v16_0.round_open_job_card_required_qty
+erp_system.patches.v16_0.add_accounting_dimensions_to_request_for_quotation_item
+erp_system.patches.v16_0.restrict_company_address_flag
+erp_system.patches.v16_0.restrict_employee_project_perms_to_select
+erp_system.patches.v16_0.set_stock_uom_on_plan_rows_without_conversion
+erp_system.patches.v16_0.recalculate_ordered_qty_of_material_requests_ordered_in_parts
+erp_system.patches.v16_0.recalculate_received_qty_of_material_requests_received_in_parts
+erp_system.patches.v16_0.enable_party_overview_dashboard
+erp_system.patches.v16_0.recalculate_returned_qty_of_customer_material_returned_in_parts
+erp_system.patches.v16_0.recalculate_transferred_qty_of_work_orders_with_mixed_transfers
+erp_system.patches.v16_0.set_reserved_components_return_cutoff
+erp_system.patches.v16_0.create_default_workstation_types
+erp_system.patches.v16_0.enable_operations_and_job_cards
+erp_system.patches.v16_0.set_accounting_dimension_filter_options
+erp_system.patches.v16_0.set_posting_date_in_payment_entry_reference
+erp_system.patches.v16_0.drop_warehouse_serial_no_index_from_serial_and_batch_entry
+erp_system.patches.v16_0.set_shipping_rule_tax_rows
+erp_system.patches.v16_0.recalculate_ordered_qty_of_material_requests_ordered_by_old_subcontracting_flow

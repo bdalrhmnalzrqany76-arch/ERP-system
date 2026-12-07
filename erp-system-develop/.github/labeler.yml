@@ -1,0 +1,42 @@
+accounts:
+- erp_system/accounts/**
+- erp_system/controllers/accounts_controller.py
+- erp_system/controllers/taxes_and_totals.py
+
+stock:
+- erp_system/stock/**
+- erp_system/controllers/stock_controller.py
+- erp_system/controllers/item_variant.py
+
+assets:
+- erp_system/assets/**
+
+regional:
+- erp_system/regional/**
+
+selling:
+- erp_system/selling/**
+- erp_system/controllers/selling_controller.py
+
+buying:
+- erp_system/buying/**
+- erp_system/controllers/buying_controller.py
+
+support:
+- erp_system/support/**
+
+POS:
+- erp_system/accounts/doctype/pos*/**
+- erp_system/selling/page/point_of_sale/**
+
+maintenance:
+- erp_system/maintenance/**
+
+manufacturing:
+- erp_system/manufacturing/**
+
+crm:
+- erp_system/crm/**
+
+projects:
+- erp_system/projects/**
